@@ -6,6 +6,8 @@ L’API de dépôt ne répond pas
 
 * **Ban legacy API - fetch failed**
 
+Appel vers l'ancien socle qui n'est pas passé.
+
 
 * **Missing rights - districtIDs a067a7e5-1cbc-43a0-a051-c712a9d21d2d are not part of the authorized districts to be updated**
 
